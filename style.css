@@ -1,0 +1,96 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f6fb;
+  color: #1f2937;
+  display: flex;
+  justify-content: center;
+  padding: 32px 16px;
+}
+
+.card {
+  width: 100%;
+  max-width: 560px;
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 28px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.subtitle {
+  color: #4b5563;
+  margin-top: 4px;
+}
+
+.greeting-box {
+  display: flex;
+  gap: 10px;
+  margin: 18px 0;
+}
+
+input[type="text"] {
+  flex: 1;
+  padding: 10px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  background: #2563eb;
+  color: #fff;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+hr {
+  border: none;
+  border-top: 1px solid #e5e7eb;
+  margin: 24px 0;
+}
+
+.question {
+  margin-bottom: 16px;
+}
+
+.question label {
+  display: inline-block;
+  margin-right: 16px;
+  cursor: pointer;
+}
+
+.result {
+  margin-top: 14px;
+  font-weight: bold;
+}.secondary-btn {
+  background: #e5e7eb;
+  color: #1f2937;
+  margin-left: 8px;
+}
+
+.secondary-btn:hover {
+  background: #d1d5db;
+}
+
+.result.pass {
+  color: #15803d;
+}
+
+.result.mid {
+  color: #b45309;
+}
+
+.result.fail {
+  color: #b91c1c;
+}

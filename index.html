@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>გაცნობის გვერდი</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="card">
+    <h1 id="greeting">გამარჯობა!</h1>
+    <p class="subtitle">ვსწავლობ Front-End-ს: HTML, CSS და JavaScript.</p>
+
+    <div class="greeting-box">
+      <input id="nameInput" type="text" placeholder="შეიყვანე შენი სახელი" />
+      <button id="greetBtn" type="button">მისალმება</button>
+    </div>
+
+    <hr />
+
+    <section class="quiz">
+      <h2>3-კითხვიანი მინი-ტესტი</h2>
+
+      <div class="question">
+        <p>1. რას აბრუნებს <code>18 === "18"</code>?</p>
+        <label><input type="radio" name="q1" value="true" /> true</label>
+        <label><input type="radio" name="q1" value="false" /> false</label>
+      </div>
+
+      <div class="question">
+        <p>2. <code>false || true</code> რა შედეგს იძლევა?</p>
+        <label><input type="radio" name="q2" value="true" /> true</label>
+        <label><input type="radio" name="q2" value="false" /> false</label>
+      </div>
+
+      <div class="question">
+        <p>3. <code>score >= 90</code>-ში <code>90</code> შედის?</p>
+        <label><input type="radio" name="q3" value="yes" /> კი</label>
+        <label><input type="radio" name="q3" value="no" /> არა</label>
+      </div>
+
+      <button id="submitQuizBtn" type="button">შედეგის ნახვა</button>
+      <p id="quizResult" class="result"></p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html><button id="submitQuizBtn" type="button">შედეგის ნახვა</button>
+<button id="resetQuizBtn" type="button" class="secondary-btn">თავიდან დაწყება</button>
+<p id="quizResult" class="result"></p>
